@@ -3,7 +3,7 @@ import { tokenStorage } from "../storage/tokenStorage";
 
 
 const apiClient =axios.create({
-    baseURL:"https:localhost/v1",
+    baseURL:"https://web-production-2f6b.up.railway.app",
     timeout:10000,
     headers:{
         "Content-Type": "application/json",
